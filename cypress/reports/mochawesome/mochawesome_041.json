@@ -1,0 +1,343 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 12,
+    "passes": 5,
+    "pending": 0,
+    "failures": 7,
+    "start": "2026-07-29T20:20:06.821Z",
+    "end": "2026-07-29T20:20:40.332Z",
+    "duration": 33511,
+    "testsRegistered": 12,
+    "passPercent": 41.66666666666667,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "1dc70d25-39f3-4af1-ae46-54fa6f9ae4ad",
+      "title": "",
+      "fullFile": "cypress/e2e/lesson21/2-garage.cy.js",
+      "file": "cypress/e2e/lesson21/2-garage.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+          "title": "Garage Section Comprehensive Tests (POM)",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Should open Add car modal when clicking header button",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 1. Should open Add car modal when clicking header button",
+              "timedOut": null,
+              "duration": 2478,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.modalTitle.should('have.text', 'Add a car');",
+              "err": {},
+              "uuid": "6fd00df3-de50-43a8-8b08-ea51d05b6a01",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Submit button should be disabled by default in Add car modal",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 2. Submit button should be disabled by default in Add car modal",
+              "timedOut": null,
+              "duration": 2036,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.submitAddCarBtn.should('have.attr', 'disabled');",
+              "err": {},
+              "uuid": "51c7c7fa-567d-4ebc-a03d-f33c66fec392",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "3. Mileage field should show validation error when empty and blurred",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 3. Mileage field should show validation error when empty and blurred",
+              "timedOut": null,
+              "duration": 1973,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.mileageInput.focus().blur();\n_GaragePage.garagePage.mileageInput.should('have.class', 'is-invalid');",
+              "err": {},
+              "uuid": "a08337a7-0c72-4043-9e2b-fdf8aa10cd06",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "4. Should display error for negative mileage value",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 4. Should display error for negative mileage value",
+              "timedOut": null,
+              "duration": 6613,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.selectBrand('Audi');\n_GaragePage.garagePage.selectModel('TT');\n_GaragePage.garagePage.fillMileage('-50');\n_GaragePage.garagePage.mileageInput.should('have.class', 'is-invalid');\n_GaragePage.garagePage.submitAddCarBtn.should('have.attr', 'disabled');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<input#addCarMileage.form-control.ng-untouched.ng-invalid.ng-dirty>' to have class 'is-invalid'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<input#addCarMileage.form-control.ng-untouched.ng-invalid.ng-dirty>' to have class 'is-invalid'\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:50:28)",
+                "diff": null
+              },
+              "uuid": "2c2fb152-21e0-4178-a6c4-4f3d91652351",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "5. Should display error for mileage exceeding maximum limit",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 5. Should display error for mileage exceeding maximum limit",
+              "timedOut": null,
+              "duration": 6728,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.selectBrand('BMW');\n_GaragePage.garagePage.selectModel('5');\n_GaragePage.garagePage.fillMileage('1000000');\n_GaragePage.garagePage.mileageInput.should('have.class', 'is-invalid');\n_GaragePage.garagePage.submitAddCarBtn.should('have.attr', 'disabled');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: expected '<input#addCarMileage.form-control.ng-untouched.ng-dirty.ng-invalid>' to have class 'is-invalid'",
+                "estack": "AssertionError: Timed out retrying after 4000ms: expected '<input#addCarMileage.form-control.ng-untouched.ng-dirty.ng-invalid>' to have class 'is-invalid'\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:59:28)",
+                "diff": null
+              },
+              "uuid": "9cf7915f-a1d2-4dc7-b5d2-3418352a6dab",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "6. Should close modal via Cancel button",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 6. Should close modal via Cancel button",
+              "timedOut": null,
+              "duration": 1941,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.cancelModalBtn.click();\n_GaragePage.garagePage.modalTitle.should('not.exist');",
+              "err": {},
+              "uuid": "8fc9e3e1-2348-4c73-8c99-2ee897458d99",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "7. Should close modal via X cross icon",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 7. Should close modal via X cross icon",
+              "timedOut": null,
+              "duration": 1975,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_GaragePage.garagePage.clickAddCar();\n_GaragePage.garagePage.closeModalBtn.click();\n_GaragePage.garagePage.modalTitle.should('not.exist');",
+              "err": {},
+              "uuid": "93f64a31-f075-42bc-8d1f-dd4e8e0a3641",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "8. Successfully generate and add Audi TT from pool",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 8. Successfully generate and add Audi TT from pool",
+              "timedOut": null,
+              "duration": 1667,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const car = carsPool[0];\n_GaragePage.garagePage.addCar(car.brand, car.model, car.mileage);\ncy.contains('.car_name', `${car.brand} ${car.model}`).should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:77:15)\n    at runnable.fn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:149117:19)\n    at callFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168461:21)\n    at Runnable.run (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168448:7)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:174548:30)\n    at PassThroughHandlerContext.finallyHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "eb66e57d-6ba2-4d35-94cf-a9ef3aef5b8d",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "9. Successfully generate and add BMW 5 from pool",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 9. Successfully generate and add BMW 5 from pool",
+              "timedOut": null,
+              "duration": 1705,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const car = carsPool[1];\n_GaragePage.garagePage.addCar(car.brand, car.model, car.mileage);\ncy.contains('.car_name', `${car.brand} ${car.model}`).should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:83:15)\n    at runnable.fn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:149117:19)\n    at callFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168461:21)\n    at Runnable.run (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168448:7)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:174548:30)\n    at PassThroughHandlerContext.finallyHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "ea9be224-1f88-43cf-92cb-d25eb05232ad",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "10. Successfully generate and add Ford Fiesta from pool",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 10. Successfully generate and add Ford Fiesta from pool",
+              "timedOut": null,
+              "duration": 2739,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const car = carsPool[2];\n_GaragePage.garagePage.addCar(car.brand, car.model, car.mileage);\ncy.contains('.car_name', `${car.brand} ${car.model}`).should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:89:15)\n    at runnable.fn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:149117:19)\n    at callFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168461:21)\n    at Runnable.run (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168448:7)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:174548:30)\n    at PassThroughHandlerContext.finallyHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "865b11e3-b475-40fe-a177-6bdd8ee70219",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "11. Successfully generate and add Porsche 911 from pool",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 11. Successfully generate and add Porsche 911 from pool",
+              "timedOut": null,
+              "duration": 1665,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const car = carsPool[3];\n_GaragePage.garagePage.addCar(car.brand, car.model, car.mileage);\ncy.contains('.car_name', `${car.brand} ${car.model}`).should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:95:15)\n    at runnable.fn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:149117:19)\n    at callFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168461:21)\n    at Runnable.run (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168448:7)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:174548:30)\n    at PassThroughHandlerContext.finallyHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "60e1dd95-0698-4408-a1c5-ef28afe9d869",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "12. Successfully generate and add Fiat Palio from pool",
+              "fullTitle": "Garage Section Comprehensive Tests (POM) 12. Successfully generate and add Fiat Palio from pool",
+              "timedOut": null,
+              "duration": 1704,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "const car = carsPool[4];\n_GaragePage.garagePage.addCar(car.brand, car.model, car.mileage);\ncy.contains('.car_name', `${car.brand} ${car.model}`).should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/2-garage.cy.js:101:15)\n    at runnable.fn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:149117:19)\n    at callFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168461:21)\n    at Runnable.run (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:168448:7)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:174548:30)\n    at PassThroughHandlerContext.finallyHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4042:23)\n    at PassThroughHandlerContext.tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)",
+                "diff": null
+              },
+              "uuid": "00c50a8c-9399-4423-8d30-6d247fe1f55d",
+              "parentUUID": "dfc68be5-1b83-4555-9eb4-e2b0b48c9126",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "6fd00df3-de50-43a8-8b08-ea51d05b6a01",
+            "51c7c7fa-567d-4ebc-a03d-f33c66fec392",
+            "a08337a7-0c72-4043-9e2b-fdf8aa10cd06",
+            "8fc9e3e1-2348-4c73-8c99-2ee897458d99",
+            "93f64a31-f075-42bc-8d1f-dd4e8e0a3641"
+          ],
+          "failures": [
+            "2c2fb152-21e0-4178-a6c4-4f3d91652351",
+            "9cf7915f-a1d2-4dc7-b5d2-3418352a6dab",
+            "eb66e57d-6ba2-4d35-94cf-a9ef3aef5b8d",
+            "ea9be224-1f88-43cf-92cb-d25eb05232ad",
+            "865b11e3-b475-40fe-a177-6bdd8ee70219",
+            "60e1dd95-0698-4408-a1c5-ef28afe9d869",
+            "00c50a8c-9399-4423-8d30-6d247fe1f55d"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 33224,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
