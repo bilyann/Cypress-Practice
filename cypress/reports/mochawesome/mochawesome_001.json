@@ -1,0 +1,167 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-07-28T19:17:11.614Z",
+    "end": "2026-07-28T19:17:11.913Z",
+    "duration": 299,
+    "testsRegistered": 4,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 3,
+    "hasSkipped": true
+  },
+  "results": [
+    {
+      "uuid": "7366a4f9-adf5-44e7-b71e-5ff9a7a78918",
+      "title": "",
+      "fullFile": "cypress/e2e/spec.cy.js",
+      "file": "cypress/e2e/spec.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "89ac8318-53ac-4101-b3cd-8f7444b5f5c9",
+          "title": "Форма реєстрації (Валідація та кнопка Register)",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Валідація поля Name (порожнє та невалідні символи)",
+              "fullTitle": "Форма реєстрації (Валідація та кнопка Register) 1. Валідація поля Name (порожнє та невалідні символи)",
+              "timedOut": null,
+              "duration": 261,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#signupName').focus().blur();\ncy.get('#signupName').parent().find('.invalid-feedback').should('have.text', 'Name required');\ncy.get('#signupName').type('123');\ncy.get('#signupName').parent().find('.invalid-feedback').should('have.text', 'Name is invalid');",
+              "err": {
+                "message": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://qauto.forstudy.space/\n\nThe response we received from your web server was:\n\n  > 401: Unauthorized\n\nThis was considered a failure because the status code was not `2xx`.\n\nIf you do not want status codes to cause failures pass the option: `failOnStatusCode: false`\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Форма реєстрації (Валідація...`",
+                "estack": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://qauto.forstudy.space/\n\nThe response we received from your web server was:\n\n  > 401: Unauthorized\n\nThis was considered a failure because the status code was not `2xx`.\n\nIf you do not want status codes to cause failures pass the option: `failOnStatusCode: false`\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Форма реєстрації (Валідація...`\n    at <unknown> (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:136196:76)\n    at visitFailedByErr (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:135786:12)\n    at <unknown> (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:136179:13)\n    at tryCatcher (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:1667:18)\n    at _drainQueueStep (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:2377:12)\n    at _drainQueue (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (https://qauto.forstudy.space/__cypress/runner/cypress_runner.js:2256:14)\nFrom Your Spec Code:\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/spec.cy.js:3:7)",
+                "diff": null
+              },
+              "uuid": "b5ac1bb2-dea8-44f8-9f7e-24da67ed8171",
+              "parentUUID": "89ac8318-53ac-4101-b3cd-8f7444b5f5c9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Валідація поля Last Name (закоротке значення)",
+              "fullTitle": "Форма реєстрації (Валідація та кнопка Register) 2. Валідація поля Last Name (закоротке значення)",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#signupLastName').type('A').blur();\ncy.get('#signupLastName').parent().find('.invalid-feedback').should('have.text', 'Last name has to be from 2 to 20 characters long');",
+              "err": {},
+              "uuid": "7e269799-21be-4648-91ec-47f1f198cb50",
+              "parentUUID": "89ac8318-53ac-4101-b3cd-8f7444b5f5c9",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "3. Валідація поля Password (слабкий пароль)",
+              "fullTitle": "Форма реєстрації (Валідація та кнопка Register) 3. Валідація поля Password (слабкий пароль)",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#signupPassword').type('qwer123').blur();\ncy.get('#signupPassword').parent().find('.invalid-feedback').should('have.text', 'Password has to be from 8 to 15 characters long and contain at least one integer, one capital, and one small letter');",
+              "err": {},
+              "uuid": "ba191a30-d9ff-43c4-9b71-a42adf9d2716",
+              "parentUUID": "89ac8318-53ac-4101-b3cd-8f7444b5f5c9",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "4. Перевірка наявності головної кнопки Register",
+              "fullTitle": "Форма реєстрації (Валідація та кнопка Register) 4. Перевірка наявності головної кнопки Register",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Перевіряємо, що синя кнопка Register присутня у формі та заблокована (бо поля не заповнені)\ncy.get('.modal-footer .btn-primary').should('be.visible').and('have.text', 'Register');",
+              "err": {},
+              "uuid": "912f1053-3d5f-41b6-ac55-7a145645e552",
+              "parentUUID": "89ac8318-53ac-4101-b3cd-8f7444b5f5c9",
+              "isHook": false,
+              "skipped": true
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "b5ac1bb2-dea8-44f8-9f7e-24da67ed8171"
+          ],
+          "pending": [],
+          "skipped": [
+            "7e269799-21be-4648-91ec-47f1f198cb50",
+            "ba191a30-d9ff-43c4-9b71-a42adf9d2716",
+            "912f1053-3d5f-41b6-ac55-7a145645e552"
+          ],
+          "duration": 261,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

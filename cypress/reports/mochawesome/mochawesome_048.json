@@ -1,0 +1,186 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-07-29T20:32:15.777Z",
+    "end": "2026-07-29T20:32:18.058Z",
+    "duration": 2281,
+    "testsRegistered": 5,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 4,
+    "hasSkipped": true
+  },
+  "results": [
+    {
+      "uuid": "a2c8bb15-b692-4fea-8914-34356b65563c",
+      "title": "",
+      "fullFile": "cypress/e2e/lesson21/3-expenses.cy.js",
+      "file": "cypress/e2e/lesson21/3-expenses.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+          "title": "Fuel Expenses Section Tests (POM)",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Should open Add expense modal",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 1. Should open Add expense modal",
+              "timedOut": null,
+              "duration": 2245,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.clickAddExpense();\n_ExpensesPage.expensesPage.modalTitle.should('have.text', 'Add an expense');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Fuel Expenses Section Tests...`",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Fuel Expenses Section Tests...`\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/3-expenses.cy.js:24:19)\n    at getRet (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120444:20)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at Context.thenFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120455:66)\n    at Context.then (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120706:21)\n    at wrapped (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:148844:19)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154929:15)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)",
+                "diff": null
+              },
+              "uuid": "f05bce0d-1104-47c3-9f54-2d73b0a2ce19",
+              "parentUUID": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Submit button should be disabled when expense form is empty",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 2. Submit button should be disabled when expense form is empty",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.clickAddExpense();\n_ExpensesPage.expensesPage.submitExpenseBtn.should('have.attr', 'disabled');",
+              "err": {},
+              "uuid": "4ad40f09-51e2-4dfd-90f1-d2d2fed04eef",
+              "parentUUID": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "3. Liters field should show validation error when empty after blur",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 3. Liters field should show validation error when empty after blur",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.clickAddExpense();\n_ExpensesPage.expensesPage.litersInput.focus().blur();\n_ExpensesPage.expensesPage.litersInput.should('have.class', 'is-invalid');",
+              "err": {},
+              "uuid": "447f5ddf-e569-4eaa-8943-42ab090d22fe",
+              "parentUUID": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "4. Total cost field should show validation error for negative number",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 4. Total cost field should show validation error for negative number",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.clickAddExpense();\n_ExpensesPage.expensesPage.fillTotalCost('-15');\n_ExpensesPage.expensesPage.totalCostInput.blur();\n_ExpensesPage.expensesPage.totalCostInput.should('have.class', 'is-invalid');\n_ExpensesPage.expensesPage.submitExpenseBtn.should('have.attr', 'disabled');",
+              "err": {},
+              "uuid": "dea579e5-f730-447f-8f24-2ba6a10c50fc",
+              "parentUUID": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "5. Successfully add fuel expense for the existing car from Garage",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 5. Successfully add fuel expense for the existing car from Garage",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.addExpense('Audi TT', '215', '1', '2.50');\n_ExpensesPage.expensesPage.expensesTableRows.should('have.length.greaterThan', 0);\ncy.contains('td', '215').should('be.visible');\ncy.contains('td', '1.00L').should('be.visible');\ncy.contains('td', '2.00 USD').should('be.visible');",
+              "err": {},
+              "uuid": "797f88b0-a75e-4f3f-a2e9-a73f6aeddaac",
+              "parentUUID": "54c99160-145e-4bcf-ae5b-a2aa077c56b0",
+              "isHook": false,
+              "skipped": true
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "f05bce0d-1104-47c3-9f54-2d73b0a2ce19"
+          ],
+          "pending": [],
+          "skipped": [
+            "4ad40f09-51e2-4dfd-90f1-d2d2fed04eef",
+            "447f5ddf-e569-4eaa-8943-42ab090d22fe",
+            "dea579e5-f730-447f-8f24-2ba6a10c50fc",
+            "797f88b0-a75e-4f3f-a2e9-a73f6aeddaac"
+          ],
+          "duration": 2245,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

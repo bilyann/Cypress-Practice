@@ -1,0 +1,186 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-07-28T19:17:58.357Z",
+    "end": "2026-07-28T19:17:58.792Z",
+    "duration": 435,
+    "testsRegistered": 5,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 4,
+    "hasSkipped": true
+  },
+  "results": [
+    {
+      "uuid": "ffcb887f-33cd-4e45-8003-6775a7d11e5a",
+      "title": "",
+      "fullFile": "cypress/e2e/hw19.cy.js",
+      "file": "cypress/e2e/hw19.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+          "title": "Homework 19: Header and Contacts elements search",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Should verify the header logo is visible",
+              "fullTitle": "Homework 19: Header and Contacts elements search 1. Should verify the header logo is visible",
+              "timedOut": null,
+              "duration": 399,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(headerBlock).find('.header_logo').should('be.visible');",
+              "err": {
+                "message": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://qauto2.forstudy.space/\n\nThe response we received from your web server was:\n\n  > 401: Unauthorized\n\nThis was considered a failure because the status code was not `2xx`.\n\nIf you do not want status codes to cause failures pass the option: `failOnStatusCode: false`\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Homework 19: Header and Con...`",
+                "estack": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://qauto2.forstudy.space/\n\nThe response we received from your web server was:\n\n  > 401: Unauthorized\n\nThis was considered a failure because the status code was not `2xx`.\n\nIf you do not want status codes to cause failures pass the option: `failOnStatusCode: false`\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Homework 19: Header and Con...`\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:136196:76)\n    at visitFailedByErr (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:135786:12)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:136179:13)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1667:18)\n    at _drainQueueStep (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:2377:12)\n    at _drainQueue (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:2256:14)\nFrom Your Spec Code:\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/hw19.cy.js:8:7)",
+                "diff": null
+              },
+              "uuid": "e220fbcb-f0ae-4fd1-b22e-7b39ef46aa2b",
+              "parentUUID": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Should verify navigation buttons and links in the header",
+              "fullTitle": "Homework 19: Header and Contacts elements search 2. Should verify navigation buttons and links in the header",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(headerBlock).within(() => {\n  // \"Home\" — це тег 'a', а \"About\" та \"Contacts\" — кнопки 'button'\n  cy.contains('a.header-link', 'Home').should('be.visible');\n  cy.contains('button.header-link', 'About').should('be.visible');\n  cy.contains('button.header-link', 'Contacts').should('be.visible');\n});",
+              "err": {},
+              "uuid": "f7ac92bb-6921-45ce-a753-45f90a333212",
+              "parentUUID": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "3. Should verify auth buttons in the header",
+              "fullTitle": "Homework 19: Header and Contacts elements search 3. Should verify auth buttons in the header",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(headerBlock).within(() => {\n  cy.get('.header_signin').should('be.visible').and('have.text', 'Sign In');\n  cy.get('.header-link.-guest').should('be.visible').and('have.text', 'Guest log in');\n});",
+              "err": {},
+              "uuid": "ae63d967-cb77-4460-8ac3-ae241920ba9e",
+              "parentUUID": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "4. Should verify web and email links in the contacts section",
+              "fullTitle": "Homework 19: Header and Contacts elements search 4. Should verify web and email links in the contacts section",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(contactsSection).within(() => {\n  // Перевіряємо посилання на сайт Hillel\n  cy.contains('a', 'ithillel.ua').should('be.visible').and('have.attr', 'href', 'https://ithillel.ua');\n  // Перевіряємо email за видимим текстом та реальним href атрибутом з DOM\n  cy.contains('a', 'support@ithillel.ua').should('be.visible').and('have.attr', 'href', 'mailto:developer@ithillel.ua');\n});",
+              "err": {},
+              "uuid": "5ae96b92-c329-41e8-bd32-c82440228ebb",
+              "parentUUID": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+              "isHook": false,
+              "skipped": true
+            },
+            {
+              "title": "5. Should verify all 5 social media icons and links",
+              "fullTitle": "Homework 19: Header and Contacts elements search 5. Should verify all 5 social media icons and links",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get(contactsSection).within(() => {\n  // Збираємо іконки за загальним класом і перевіряємо кількість (Best Practice)\n  cy.get('.socials_icon').should('have.length', 5).each($icon => {\n    cy.wrap($icon).should('be.visible');\n  });\n  // Додатково перевіряємо наявність конкретних соцмереж за їхніми класами\n  cy.get('.icon-facebook').should('exist');\n  cy.get('.icon-telegram').should('exist');\n  cy.get('.icon-youtube').should('exist');\n  cy.get('.icon-instagram').should('exist');\n  cy.get('.icon-linkedin').should('exist');\n});",
+              "err": {},
+              "uuid": "da7fd6ef-eef5-4721-8a1f-80108fc88bab",
+              "parentUUID": "9f0ca97f-e50d-4be2-bcb7-7ea6929df682",
+              "isHook": false,
+              "skipped": true
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "e220fbcb-f0ae-4fd1-b22e-7b39ef46aa2b"
+          ],
+          "pending": [],
+          "skipped": [
+            "f7ac92bb-6921-45ce-a753-45f90a333212",
+            "ae63d967-cb77-4460-8ac3-ae241920ba9e",
+            "5ae96b92-c329-41e8-bd32-c82440228ebb",
+            "da7fd6ef-eef5-4721-8a1f-80108fc88bab"
+          ],
+          "duration": 399,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

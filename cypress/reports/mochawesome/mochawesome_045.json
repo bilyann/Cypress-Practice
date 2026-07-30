@@ -1,0 +1,201 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 5,
+    "passes": 0,
+    "pending": 0,
+    "failures": 5,
+    "start": "2026-07-29T20:28:01.193Z",
+    "end": "2026-07-29T20:28:32.544Z",
+    "duration": 31351,
+    "testsRegistered": 5,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "b4654e54-b19b-4d0f-97cc-26973f9e656b",
+      "title": "",
+      "fullFile": "cypress/e2e/lesson21/3-expenses.cy.js",
+      "file": "cypress/e2e/lesson21/3-expenses.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+          "title": "Fuel Expenses Section Tests (POM)",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Should open Add expense modal",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 1. Should open Add expense modal",
+              "timedOut": null,
+              "duration": 6663,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.then(() => {\n  try {\n    _ExpensesPage.expensesPage.clickAddExpense();\n    _ExpensesPage.expensesPage.modalTitle.should('have.text', 'Add an expense');\n  } catch (err) {\n    cy.log('Test 1 failed, continuing...', err.message);\n  }\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-xly-c72=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-xly-c72=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at Object.isNotDisabled (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:155907:58)\n    at runAllChecks (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113111:26)\n    at retryActionability (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113201:16)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154649:70)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154549:14)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:5420:46)",
+                "diff": null
+              },
+              "uuid": "a2881e07-68d1-42c1-9466-b84883b86fdb",
+              "parentUUID": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Submit button should be disabled when expense form is empty",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 2. Submit button should be disabled when expense form is empty",
+              "timedOut": null,
+              "duration": 6264,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.then(() => {\n  try {\n    _ExpensesPage.expensesPage.clickAddExpense();\n    _ExpensesPage.expensesPage.submitExpenseBtn.should('have.attr', 'disabled');\n  } catch (err) {\n    cy.log('Test 2 failed, continuing...', err.message);\n  }\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-afv-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-afv-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at Object.isNotDisabled (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:155907:58)\n    at runAllChecks (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113111:26)\n    at retryActionability (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113201:16)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154649:70)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154549:14)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:5420:46)",
+                "diff": null
+              },
+              "uuid": "37460547-8123-4579-a175-61c75c3faadd",
+              "parentUUID": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "3. Liters field should show validation error when empty after blur",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 3. Liters field should show validation error when empty after blur",
+              "timedOut": null,
+              "duration": 6107,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.then(() => {\n  try {\n    _ExpensesPage.expensesPage.clickAddExpense();\n    _ExpensesPage.expensesPage.litersInput.focus().blur();\n    _ExpensesPage.expensesPage.litersInput.should('have.class', 'is-invalid');\n  } catch (err) {\n    cy.log('Test 3 failed, continuing...', err.message);\n  }\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-yjv-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-yjv-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at Object.isNotDisabled (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:155907:58)\n    at runAllChecks (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113111:26)\n    at retryActionability (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113201:16)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154649:70)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154549:14)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:5420:46)",
+                "diff": null
+              },
+              "uuid": "3b7697a9-ad05-4f14-89a6-60889ba7090c",
+              "parentUUID": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "4. Total cost field should show validation error for negative number",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 4. Total cost field should show validation error for negative number",
+              "timedOut": null,
+              "duration": 6078,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.then(() => {\n  try {\n    _ExpensesPage.expensesPage.clickAddExpense();\n    _ExpensesPage.expensesPage.fillTotalCost('-15');\n    _ExpensesPage.expensesPage.totalCostInput.blur();\n    _ExpensesPage.expensesPage.totalCostInput.should('have.class', 'is-invalid');\n    _ExpensesPage.expensesPage.submitExpenseBtn.should('have.attr', 'disabled');\n  } catch (err) {\n    cy.log('Test 4 failed, continuing...', err.message);\n  }\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-yhd-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-yhd-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at Object.isNotDisabled (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:155907:58)\n    at runAllChecks (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113111:26)\n    at retryActionability (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113201:16)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154649:70)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154549:14)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:5420:46)",
+                "diff": null
+              },
+              "uuid": "da9c170e-17eb-45fd-9479-a60901478a7d",
+              "parentUUID": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "5. Successfully add fuel expense for the existing car from Garage",
+              "fullTitle": "Fuel Expenses Section Tests (POM) 5. Successfully add fuel expense for the existing car from Garage",
+              "timedOut": null,
+              "duration": 6146,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.then(() => {\n  try {\n    _ExpensesPage.expensesPage.addExpense('Audi TT', '215', '1', '2.50');\n    _ExpensesPage.expensesPage.expensesTableRows.should('have.length.greaterThan', 0);\n    cy.contains('td', '215').should('be.visible');\n    cy.contains('td', '1.00L').should('be.visible');\n    cy.contains('td', '2.50 USD').should('be.visible');\n  } catch (err) {\n    cy.log('Test 5 failed, continuing...', err.message);\n  }\n});",
+              "err": {
+                "message": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-lkl-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with",
+                "estack": "CypressError: Timed out retrying after 4050ms: `cy.click()` failed because this element is `disabled`:\n\n`<button _ngcontent-lkl-c80=\"\" class=\"btn btn-primary\" disabled=\"\">Add an ...</button>`\n\nFix this problem, or use `{force: true}` to disable error checking.\n\nhttps://on.cypress.io/element-cannot-be-interacted-with\n    at Object.isNotDisabled (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:155907:58)\n    at runAllChecks (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113111:26)\n    at retryActionability (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:113201:16)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at whenStable (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154649:70)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154549:14)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1671:18)\n    at Promise._fulfill (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1615:18)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:5420:46)",
+                "diff": null
+              },
+              "uuid": "2ceaaa0d-155d-4dd4-bce1-b0d27fbb6220",
+              "parentUUID": "adfd4ea4-05e8-4130-9b41-a47c10e5019a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "a2881e07-68d1-42c1-9466-b84883b86fdb",
+            "37460547-8123-4579-a175-61c75c3faadd",
+            "3b7697a9-ad05-4f14-89a6-60889ba7090c",
+            "da9c170e-17eb-45fd-9479-a60901478a7d",
+            "2ceaaa0d-155d-4dd4-bce1-b0d27fbb6220"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 31258,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

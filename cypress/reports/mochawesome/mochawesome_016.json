@@ -1,0 +1,129 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-07-29T19:35:42.269Z",
+    "end": "2026-07-29T19:35:45.362Z",
+    "duration": 3093,
+    "testsRegistered": 2,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 1,
+    "hasSkipped": true
+  },
+  "results": [
+    {
+      "uuid": "14d5cedd-5213-404c-a990-b5d09bfb9e80",
+      "title": "",
+      "fullFile": "cypress/e2e/lesson21/expenses.cy.js",
+      "file": "cypress/e2e/lesson21/expenses.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "f4d3c103-ec8f-4546-bf93-8adae0aee79a",
+          "title": "Fuel Expenses Section with Different Cars (POM)",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "1. Expenses: Add expense for Audi TT (Initial 200 -> New 215 miles, 1L, cost 2 USD)",
+              "fullTitle": "Fuel Expenses Section with Different Cars (POM) 1. Expenses: Add expense for Audi TT (Initial 200 -> New 215 miles, 1L, cost 2 USD)",
+              "timedOut": null,
+              "duration": 3057,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.addExpense('Audi TT', '215', '1', '2');\n_ExpensesPage.expensesPage.expensesTableRows.should('have.length.greaterThan', 0);\ncy.contains('td', '215').should('be.visible');\ncy.contains('td', '1.00L').should('be.visible');",
+              "err": {
+                "message": "TypeError: _GaragePage.garagePage.addCar is not a function\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Fuel Expenses Section with ...`",
+                "estack": "TypeError: _GaragePage.garagePage.addCar is not a function\n\nBecause this error occurred during a `before each` hook we are skipping the remaining tests in the current suite: `Fuel Expenses Section with ...`\n    at Context.eval (webpack://cypress-practice/./cypress/e2e/lesson21/expenses.cy.js:26:19)\n    at getRet (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120444:20)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:4285:29)\n    at Context.thenFn (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120455:66)\n    at Context.then (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:120706:21)\n    at wrapped (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:148844:19)\n    at <unknown> (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:154929:15)\n    at tryCatcher (https://qauto2.forstudy.space/__cypress/runner/cypress_runner.js:1777:23)",
+                "diff": null
+              },
+              "uuid": "93593cca-f091-4de1-9f7c-803be4299b0c",
+              "parentUUID": "f4d3c103-ec8f-4546-bf93-8adae0aee79a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "2. Expenses: Add expense for BMW 5 (Initial 300 -> New 315 miles, 1L, cost 2.5 USD)",
+              "fullTitle": "Fuel Expenses Section with Different Cars (POM) 2. Expenses: Add expense for BMW 5 (Initial 300 -> New 315 miles, 1L, cost 2.5 USD)",
+              "timedOut": null,
+              "duration": 0,
+              "state": "skipped",
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_ExpensesPage.expensesPage.addExpense('BMW 5', '315', '1', '2.5');\n_ExpensesPage.expensesPage.expensesTableRows.should('have.length.greaterThan', 0);\ncy.contains('td', '315').should('be.visible');\ncy.contains('td', '1.00L').should('be.visible');",
+              "err": {},
+              "uuid": "a8aca418-8bde-4cd5-b80f-2e60555573e3",
+              "parentUUID": "f4d3c103-ec8f-4546-bf93-8adae0aee79a",
+              "isHook": false,
+              "skipped": true
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "93593cca-f091-4de1-9f7c-803be4299b0c"
+          ],
+          "pending": [],
+          "skipped": [
+            "a8aca418-8bde-4cd5-b80f-2e60555573e3"
+          ],
+          "duration": 3057,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
