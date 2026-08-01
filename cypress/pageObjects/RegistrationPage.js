@@ -1,24 +1,42 @@
 export class RegistrationPage {
   // Селектори
-  get heroBtn() { return cy.get('button.hero-descriptor_btn'); }
-  get modalTitle() { return cy.get('.modal-title'); }
-  
-  get nameInput() { return cy.get('#signupName'); }
-  get lastNameInput() { return cy.get('#signupLastName'); }
-  get emailInput() { return cy.get('#signupEmail'); }
-  get passwordInput() { return cy.get('#signupPassword'); }
-  get repeatPasswordInput() { return cy.get('#signupRepeatPassword'); }
-  
-  get registerSubmitBtn() { return cy.get('.modal-footer button'); }
-  
+  get heroBtn() {
+    return cy.get('button.hero-descriptor_btn');
+  }
+  get modalTitle() {
+    return cy.get('.modal-title');
+  }
+
+  get nameInput() {
+    return cy.get('#signupName');
+  }
+  get lastNameInput() {
+    return cy.get('#signupLastName');
+  }
+  get emailInput() {
+    return cy.get('#signupEmail');
+  }
+  get passwordInput() {
+    return cy.get('#signupPassword');
+  }
+  get repeatPasswordInput() {
+    return cy.get('#signupRepeatPassword');
+  }
+
+  get registerSubmitBtn() {
+    return cy.get('.modal-footer button');
+  }
+
   // Методи взаємодії
   openPage() {
     const user = Cypress.env('httpAuthUser');
     const pass = Cypress.env('httpAuthPass');
     const baseUrl = Cypress.config('baseUrl');
-    
-    // Формуємо URL з урахуванням HTTP Basic Auth з конфігу
-    const urlWithAuth = baseUrl.replace('https://', `https://${user}:${pass}@`);
+
+    // Формуємо URL з безпечною перевіркою наявності Basic Auth
+    const urlWithAuth =
+      user && pass ? baseUrl.replace('https://', `https://${user}:${pass}@`) : baseUrl;
+
     cy.visit(urlWithAuth);
     return this;
   }
@@ -61,6 +79,11 @@ export class RegistrationPage {
     this.repeatPasswordInput.clear();
     if (repeatPassword) this.repeatPasswordInput.type(repeatPassword);
     this.repeatPasswordInput.blur();
+    return this;
+  }
+
+  submitRegistration() {
+    this.registerSubmitBtn.click();
     return this;
   }
 }
