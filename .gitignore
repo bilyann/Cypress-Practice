@@ -1,4 +1,7 @@
 node_modules/
-cypress/videos/
+cypress.env.json
 cypress/screenshots/
+cypress/reports/
+reports/
+screenshots/
 .DS_Store

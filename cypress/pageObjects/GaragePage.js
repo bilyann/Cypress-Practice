@@ -84,6 +84,44 @@ export class GaragePage {
     return this;
   }
 
+  // Комплексний метод для створення машини через UI
+  addCar(brand, model, mileage) {
+    this.clickAddCar();
+    this.selectBrand(brand);
+    this.selectModel(model);
+    this.fillMileage(mileage);
+    this.submitCar();
+    return this;
+  }
+
+  // --- Рекомендації викладача: Логін та перевірка/створення авто ---
+  loginAndEnsureCar(email, password) {
+    const baseUrl = Cypress.config('baseUrl');
+    const authUser = Cypress.env('httpAuthUser');
+    const authPass = Cypress.env('httpAuthPass');
+
+    const urlWithAuth =
+      authUser && authPass
+        ? baseUrl.replace('https://', `https://${authUser}:${authPass}@`)
+        : baseUrl;
+
+    cy.visit(urlWithAuth);
+    cy.get('.header_signin').click();
+    cy.get('#signinEmail').type(email);
+    cy.get('#signinPassword').type(password);
+    cy.get('.modal-footer button.btn-primary').click();
+    cy.url().should('include', '/panel/garage');
+
+    // Перевіряємо наявність машини, і якщо її немає — створюємо базу для витрат
+    cy.get('body').then(($body) => {
+      if ($body.find('.car-item').length === 0) {
+        this.addCar('Audi', 'TT', '200');
+      }
+    });
+
+    return this;
+  }
+
   // Навігаційні методи через хеадер
   navigateToExpensesViaHeader() {
     this.headerExpensesLink.click();
